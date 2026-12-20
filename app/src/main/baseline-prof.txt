@@ -1,0 +1,4 @@
+# Compiled ahead of time on the phone instead of while it's being used: all of the app's own code.
+# The libraries bring their own lists (Compose, Material, Activity).
+HSPLapp/thedoctor/portal/**->**(**)**
+Lapp/thedoctor/portal/**;

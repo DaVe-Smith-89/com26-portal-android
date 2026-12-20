@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.aab
+
+# Signing keys and Firebase settings never go in git (GitHub Actions gets them from secrets)
+*.jks
+*.keystore
+keystore.properties
+institutions/*/google-services*.json
+
+tools/node_modules/

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widgets are drawn by the launcher, which can't load the app's typeface, so their text is in the phone's own. -->
+<resources>
+    <style name="WidgetText" parent="android:TextAppearance.DeviceDefault">
+        <item name="android:textColor">@color/widget_ink</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:maxLines">1</item>
+    </style>
+    <style name="WidgetHeading" parent="WidgetText">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="WidgetSmall" parent="WidgetText">
+        <item name="android:textSize">12.5sp</item>
+        <item name="android:textColor">@color/widget_dim</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+    <style name="WidgetTitle" parent="WidgetText">
+        <item name="android:textSize">14.5sp</item>
+    </style>
+    <style name="WidgetTime" parent="WidgetText">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:ellipsize">none</item>
+    </style>
+    <style name="WidgetChip" parent="WidgetText">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="WidgetFact" parent="WidgetText">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/widget_on_card</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="WidgetCardTitle" parent="WidgetText">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/widget_on_card</item>
+        <item name="android:maxLines">2</item>
+    </style>
+    <style name="WidgetCardLine" parent="WidgetText">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/widget_on_card</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+    <style name="WidgetPreviewRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/widget_row</item>
+        <item name="android:backgroundTint">@color/widget_row</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingTop">9dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingBottom">9dp</item>
+    </style>
+</resources>

@@ -1,0 +1,14 @@
+{
+  "name": "portal-android-tools",
+  "private": true,
+  "type": "module",
+  "description": "Generates the app's colours, icons and launcher artwork. Only needed when their sources change.",
+  "scripts": {
+    "palettes": "node palettes.mjs",
+    "icons": "node icons.mjs",
+    "mark": "node mark.mjs"
+  },
+  "devDependencies": {
+    "@material/material-color-utilities": "0.4.0"
+  }
+}

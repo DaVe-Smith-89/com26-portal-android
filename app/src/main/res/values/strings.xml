@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_today">Today</string>
+    <string name="widget_today_about">The class on now or next, and the rest of your day</string>
+    <string name="widget_deadlines">Deadlines</string>
+    <string name="widget_deadlines_about">Coming quizzes, assignments and exams</string>
+    <string name="widget_inbox">Inbox</string>
+    <string name="widget_inbox_about">Reminders, timetable changes and announcements</string>
+    <string name="unread">Unread</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The class on now or next, upright: chip, time or room, title. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/tap"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_group"
+    android:foreground="?android:attr/selectableItemBackground">
+
+    <ImageView android:id="@+id/fill" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" android:scaleType="fitXY" android:src="@drawable/widget_card" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="14dp">
+
+        <FrameLayout android:id="@+id/chip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <FrameLayout android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" tools:ignore="UselessLeaf" />
+        <TextView android:id="@+id/fact" style="@style/WidgetFact" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/title" style="@style/WidgetCardTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" />
+        <TextView android:id="@+id/line" style="@style/WidgetCardLine" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" />
+    </LinearLayout>
+</FrameLayout>

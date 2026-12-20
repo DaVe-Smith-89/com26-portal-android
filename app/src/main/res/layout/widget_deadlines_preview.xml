@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shown in the launcher's widget list. Only an example. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_back"
+    tools:ignore="ContentDescription,HardcodedText,UseAppTint">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="10dp">
+
+        <TextView style="@style/WidgetHeading" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="6dp" android:paddingTop="4dp" android:paddingEnd="6dp" android:paddingBottom="10dp" android:text="@string/widget_deadlines" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="@drawable/widget_gap" android:orientation="vertical" android:showDividers="middle">
+            <LinearLayout style="@style/WidgetPreviewRow">
+                <LinearLayout android:layout_width="60sp" android:layout_height="wrap_content" android:orientation="vertical">
+                    <TextView style="@style/WidgetTime" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="25 Dec" />
+                    <TextView style="@style/WidgetSmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Fri" />
+                </LinearLayout>
+                <ImageView android:layout_width="4dp" android:layout_height="28dp" android:layout_marginEnd="10dp" android:scaleType="fitXY" android:src="@drawable/widget_pill" android:tint="@color/widget_assessment" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView style="@style/WidgetTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Control quiz 2" android:textStyle="bold" />
+                    <TextView style="@style/WidgetSmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="09:00, worth 10%" />
+                </LinearLayout>
+                <TextView style="@style/WidgetSmall" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="in 2 days" />
+            </LinearLayout>
+            <LinearLayout style="@style/WidgetPreviewRow">
+                <LinearLayout android:layout_width="60sp" android:layout_height="wrap_content" android:orientation="vertical">
+                    <TextView style="@style/WidgetTime" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="30 Dec" />
+                    <TextView style="@style/WidgetSmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Wed" />
+                </LinearLayout>
+                <ImageView android:layout_width="4dp" android:layout_height="28dp" android:layout_marginEnd="10dp" android:scaleType="fitXY" android:src="@drawable/widget_pill" android:tint="@color/widget_assessment" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView style="@style/WidgetTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Networks report" android:textStyle="bold" />
+                    <TextView style="@style/WidgetSmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Worth 20%" />
+                </LinearLayout>
+                <TextView style="@style/WidgetSmall" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="in 7 days" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

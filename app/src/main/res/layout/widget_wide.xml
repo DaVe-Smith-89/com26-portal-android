@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The card beside the rows, which share its height. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_back">
+
+    <ImageView android:id="@+id/back" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" android:scaleType="fitXY" android:src="@drawable/widget_back" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:baselineAligned="false" android:orientation="horizontal" android:padding="10dp">
+
+        <FrameLayout android:id="@+id/card" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="9" />
+        <LinearLayout android:id="@+id/rows" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="8dp" android:layout_weight="11" android:background="@drawable/widget_group" android:divider="@drawable/widget_gap" android:orientation="vertical" android:showDividers="middle" />
+    </LinearLayout>
+</FrameLayout>

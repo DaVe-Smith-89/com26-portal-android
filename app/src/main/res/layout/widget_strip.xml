@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One home-screen row high: the time and room over the title. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tap"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_group"
+    android:foreground="?android:attr/selectableItemBackground">
+
+    <ImageView android:id="@+id/fill" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" android:scaleType="fitXY" android:src="@drawable/widget_card" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center_vertical" android:orientation="vertical" android:paddingHorizontal="18dp" android:paddingVertical="6dp">
+
+        <TextView android:id="@+id/fact" style="@style/WidgetCardLine" android:layout_width="match_parent" android:layout_height="wrap_content" android:textStyle="bold" />
+        <TextView android:id="@+id/title" style="@style/WidgetCardTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:maxLines="1" />
+    </LinearLayout>
+</FrameLayout>

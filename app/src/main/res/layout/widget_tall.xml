@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A heading, the card in whatever height the rows leave, and the rows. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_back">
+
+    <ImageView android:id="@+id/back" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" android:scaleType="fitXY" android:src="@drawable/widget_back" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="10dp">
+
+        <LinearLayout
+            android:id="@+id/head"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="6dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="4dp"
+            android:paddingBottom="10dp">
+
+            <TextView android:id="@+id/heading" style="@style/WidgetHeading" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+            <TextView android:id="@+id/aside" style="@style/WidgetSmall" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" />
+            <FrameLayout android:id="@+id/badge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <FrameLayout android:id="@+id/card" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginBottom="8dp" android:layout_weight="1" />
+        <LinearLayout android:id="@+id/rows" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/widget_group" android:divider="@drawable/widget_gap" android:orientation="vertical" android:showDividers="middle" />
+        <!-- For more rows than fit: they share the whole height, so there's no gap where the next one would be. -->
+        <LinearLayout android:id="@+id/rows_full" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:background="@drawable/widget_group" android:divider="@drawable/widget_gap" android:orientation="vertical" android:showDividers="middle" android:visibility="gone" />
+        <FrameLayout android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:visibility="gone" />
+    </LinearLayout>
+</FrameLayout>
