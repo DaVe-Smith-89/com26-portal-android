@@ -8,7 +8,7 @@ what's saved on the phone.
 newer) and open it. Android asks once whether your browser may install apps. Sign in with the account
 your portal admin made for you.
 
-There is no release yet: the first comes when the portal is online.
+There is no release yet.
 
 The app talks to the portal's own server (`/api/v1`), which lives in another repository, together with
 the website. Admin work stays on the website.
